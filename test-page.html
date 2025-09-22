@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Extension Test Page</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 40px;
+                line-height: 1.6;
+            }
+            .test-section {
+                margin: 30px 0;
+                padding: 20px;
+                border: 1px solid #ccc;
+            }
+            .useful {
+                background-color: #e8f5e8;
+            }
+            .useless {
+                background-color: #ffe8e8;
+            }
+            button {
+                padding: 10px 20px;
+                margin: 10px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Browser Extension Test Page</h1>
+
+        <div class="test-section useful">
+            <h2>Useful Content Test</h2>
+            <p>
+                This section contains educational and meaningful content that
+                should be classified as "useful" by the AI.
+            </p>
+            <p>
+                Machine learning is a subset of artificial intelligence that
+                focuses on algorithms that can learn from and make predictions
+                on data. It has applications in various fields including
+                healthcare, finance, and technology.
+            </p>
+            <p>
+                The scientific method involves observation, hypothesis
+                formation, experimentation, and analysis. This systematic
+                approach has been fundamental to human progress and
+                understanding of the natural world.
+            </p>
+        </div>
+
+        <div class="test-section useless">
+            <h2>Useless Content Test</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p>
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse
+                cillum dolore eu fugiat nulla pariatur.
+            </p>
+        </div>
+
+        <div>
+            <h2>Dynamic Content Test</h2>
+            <button onclick="addUsefulContent()">Add Useful Content</button>
+            <button onclick="addUselessContent()">Add Useless Content</button>
+            <div id="dynamic-content"></div>
+        </div>
+
+        <script>
+            function addUsefulContent() {
+                document.getElementById("dynamic-content").innerHTML = `
+                <p>Photosynthesis is the process by which plants convert sunlight, carbon dioxide, and water into glucose and oxygen. This fundamental biological process is essential for life on Earth as it produces the oxygen we breathe and forms the base of most food chains.</p>
+            `;
+            }
+
+            function addUselessContent() {
+                document.getElementById("dynamic-content").innerHTML = `
+                <p>Blah blah blah meaningless text here. Random words without any educational value or purpose. Just filler content that serves no real function.</p>
+            `;
+            }
+
+            // Log when page loads
+            console.log(
+                "Test page loaded - Extension should be analyzing this content"
+            );
+        </script>
+    </body>
+</html>
